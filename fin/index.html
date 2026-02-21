@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RateMyDorm - Tamil Nadu</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">
+          <a href="index.html">Find<span>MyPG</span></a>
+        </div>
+        <div class="nav-links">
+          <a href="signin.html" class="btn btn-ghost">Sign In</a>
+          <a href="signup.html" class="btn">Sign Up</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Your resource for college dorm reviews</h1>
+          <div class="search-container">
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Search for your college..."
+            />
+            <button class="btn" onclick="searchCollege()">Search</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="popular-colleges" id="popular-colleges">
+        <div class="container">
+          <h2>Popular Colleges</h2>
+          <div class="college-grid">
+            <a href="college.html?id=anna-university" class="college-card">
+              <div class="college-image">
+                <img
+                  src="https://campusstellar.com/assets/upload/7f96e108433b5c131dca366225177537.jpg"
+                  alt="Anna University"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Anna University</h3>
+                <p>426 reviews</p>
+              </div>
+            </a>
+            <a href="college.html?id=iit-madras" class="college-card">
+              <div class="college-image">
+                <img
+                  src="https://generic.wordpress.soton.ac.uk/webscience/wp-content/uploads/sites/117/2019/04/madras.jpg"
+                  alt="IIT Madras"
+                />
+              </div>
+              <div class="college-info">
+                <h3>IIT Madras</h3>
+                <p>362 reviews</p>
+              </div>
+            </a>
+            <a href="college.html?id=loyola-college" class="college-card">
+              <div class="college-image">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYzijZ1nXyBfuJjXnGqMxYJgly5F7BQIkC0Q&s"
+                  alt="Loyola College"
+                />
+              </div>
+              <div class="college-info">
+                <h3>Loyola College</h3>
+                <p>224 reviews</p>
+              </div>
+            </a>
+            <a href="college.html?id=VIT" class="college-card">
+              <div class="college-image">
+                <img
+                  src="https://image-static.collegedunia.com/public/college_data/images/appImage/_1%20Entrance.jpg?h=260&w=360&mode=crop"
+                  alt="VIT"
+                />
+              </div>
+              <div class="college-info">
+                <h3>VIT Chennai</h3>
+                <p>182 reviews</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

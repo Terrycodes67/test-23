@@ -1,0 +1,291 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, sans-serif;
+  line-height: 1.5;
+  color: #333;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+} /* Header
+styles */
+header {
+  border-bottom: 1px solid #eee;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.logo a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #333;
+}
+.logo span {
+  color: #3b82f6;
+} /* Button
+styles */
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  transition: background-color 0.2s;
+}
+.btn:hover {
+  background-color: #2563eb;
+}
+.btn-ghost {
+  background-color: transparent;
+  color: #333;
+}
+.btn-ghost:hover {
+  background-color: #f3f4f6;
+}
+.btn-full {
+  width: 100%;
+} /* Hero section */
+.hero {
+  background-color: #f8fafc;
+  padding: 8rem 1rem;
+  text-align: center;
+  background-image: url("banner.jpeg");
+  background-size: cover;
+  background-position: center;
+}
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+.search-container {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+.search-container input {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+} /*
+College grid */
+.popular-colleges {
+  padding: 4rem 0;
+}
+.college-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.college-card {
+  text-decoration: none;
+  color: inherit;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+.college-card:hover {
+  transform: translateY(-4px);
+}
+.college-image {
+  aspect-ratio: 4/3;
+  overflow: hidden;
+}
+.college-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.college-info {
+  padding: 1rem;
+  background: white;
+}
+/* Auth pages */
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: #f8fafc;
+}
+.auth-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+.form-group {
+  margin-bottom: 1rem;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+.form-group input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.375rem;
+} /*
+College page styles */
+.college-header {
+  height: 300px;
+
+  background-position: center;
+  position: relative;
+  color: white;
+}
+.college-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+.college-header-content {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+  right: 2rem;
+}
+.college-meta {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+.college-layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 2rem;
+  padding: 2rem 0;
+}
+.dorms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+.review-card {
+  background: white;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+}
+.review-card textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.375rem;
+}
+.review-actions {
+  display: flex;
+  gap: 1rem;
+}
+.review-actions input[type="file"] {
+  display: none;
+}
+.amenities-card {
+  background: white;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+}
+.amenity {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+} /*
+Responsive design */
+@media (max-width: 768px) {
+  .college-layout {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .search-container {
+    flex-direction: column;
+  }
+}
+/* Dorm Header */
+.dorm-header {
+  background-size: cover;
+  background-position: center;
+  padding: 2rem;
+  color: white;
+  text-align: center;
+}
+
+.dorm-header-content {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+/* Dorm Content */
+.dorm-content {
+  padding: 2rem;
+}
+
+.dorm-image img {
+  position: fixed; /* Stick to viewport */
+  margin-left: -7vh;
+  width: 70vh; /* Fixed width for rectangle */
+  height: 50vh; /* Full viewport height */
+  object-fit: cover; /* Ensure image fills container */
+  border-radius: 0 8px 8px 0; /* Rounded right corners only */
+  z-index: 100; /* Ensure it stays above other content */
+}
+
+/* Container for the Google Map */
+.googlemap {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 300px;
+  height: 200px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Style the iframe */
+.googlemap iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100% !important; /* Make the iframe fill the container */
+  height: 100% !important; /* Make the iframe fill the container */
+  border: none; /* Remove iframe border */
+}

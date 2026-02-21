@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Details - RateMyDorm</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">
+          <a href="index.html">Find<span>MyPG</span></a>
+        </div>
+        <div class="nav-links">
+          <a href="signin.html" class="btn btn-ghost">Sign In</a>
+          <a href="signup.html" class="btn">Sign Up</a>
+        </div>
+      </nav>
+    </header>
+
+    <div class="college-header" id="collegeHeader">
+      <div class="college-header-content">
+        <h1 id="collegeName">College Name</h1>
+        <div class="college-meta">
+          <span id="collegeLocation">Location</span>
+          <span id="collegeRating">Rating: 4.5 (426 reviews)</span>
+        </div>
+      </div>
+    </div>
+
+    <main class="college-content">
+      <div class="container college-layout">
+        <div class="college-main">
+          <section class="dorms-section">
+            <h2>Dorms</h2>
+            <div class="dorms-grid" id="dormsGrid">
+              <!-- Dorms will be populated by JavaScript -->
+            </div>
+          </section>
+
+          <section class="review-section">
+            <h2>Write a Review <br /><br /></h2>
+            <div class="review-card">
+              <form id="reviewForm" onsubmit="handleReviewSubmit(event)">
+                <textarea
+                  placeholder="Share your experience..."
+                  required
+                ></textarea>
+                <div class="review-actions">
+                  <input
+                    type="file"
+                    id="photoUpload"
+                    accept="image/*"
+                    multiple
+                  />
+                  <label for="photoUpload" class="btn">Add Photos</label>
+                  <button type="submit" class="btn">Submit Review</button>
+                </div>
+              </form>
+            </div>
+          </section>
+        </div>
+
+        <aside class="college-sidebar">
+          <h2>Nearby Amenities</h2>
+          <div class="amenities-card">
+            <div class="amenity">
+              <span class="amenity-icon">🏋️</span>
+              <span>Campus Gym</span>
+            </div>
+            <div class="amenity">
+              <span class="amenity-icon">🍽️</span>
+              <span>College Mess</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
